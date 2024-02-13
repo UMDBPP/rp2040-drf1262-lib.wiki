@@ -1,5 +1,5 @@
 
-> **The below is out of date now! If you want to use this example for some reason grab commit 8e945db**
+> **The below is out of date now! Use the basic example in the examples directory. If you want to use this example for some reason grab commit 8e945db**
 > -- Shipman
 
 The below is by no means what I would consider "optimal" but it shows the minimum necessary to transmit and receive.
